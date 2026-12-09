@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="user">Username:</label><br>
+    <input type="text" id="user"><br>
+    <label for="pass">Password:</label><br>
+    <input type="password" id="pass"><br>
+    
+
+    <p id="output"></p>
+
+    <button onclick="login()">login</button>
+
+    <script>
+        let student = {
+            "username":"dalanon",
+            "password":"honda"
+        }
+
+        function login(){
+            let username = document.getElementById ("user").value
+            let password = document.getElementById ("pass").value
+            
+            if(student.username === username &&
+                student.password === password){
+               alert("Correct Credential");
+            }else{
+                alert("Incorrect credential");
+            }
+        }
+        document.getElementById("output").innerHTML=student
+    </script>
+
+</body>
+</html>

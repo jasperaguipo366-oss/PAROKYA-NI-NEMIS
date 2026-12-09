@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch - Movie Recommendations</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="reference.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🎬 CineMatch</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#watchlist">Watchlist</a>
+        </nav>
+    </header>
+
+   
+<section class="hero">
+    <h1>Movies That Match Your Mood.</h1>
+
+    <p>
+        Discover amazing films, explore new stories,
+        and find your next favorite movie.
+        Your movie journey starts here.
+    </p>
+
+    <button onclick="scrollToMovies()">
+        Explore Movies 
+    </button>
+</section>
+
+
+    <section class="container" id="movies">
+
+        <h2>🎥 Recommended Movies</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search for a movie..."
+        >
+
+        <div class="filters">
+            <button class="active" onclick="filterMovies('All', this)">All</button>
+            <button onclick="filterMovies('Action', this)">Action</button>
+            <button onclick="filterMovies('Romance', this)">Romance</button>
+            <button onclick="filterMovies('Comedy', this)">Comedy</button>
+            <button onclick="filterMovies('Horror', this)">Horror</button>
+            <button onclick="filterMovies('Sci-Fi', this)">Sci-Fi</button>
+        </div>
+
+        <div class="movie-grid" id="movieGrid"></div>
+
+    </section>
+
+    <section class="container" id="watchlist">
+        <h2> My Watchlist</h2>
+        <div class="movie-grid" id="watchlistGrid"></div>
+    </section>
+
+    
+    <!-- External JavaScript -->
+    <script src="reference.js"></script>
+
+    
+<div class="filters">
+    <button class="active" onclick="filterMovies('All', this)">All</button>
+    <button onclick="filterMovies('Action', this)">Action</button>
+    <button onclick="filterMovies('Romance', this)">Romance</button>
+    <button onclick="filterMovies('Comedy', this)">Comedy</button>
+    <button onclick="filterMovies('Horror', this)">Horror</button>
+    <button onclick="filterMovies('Sci-Fi', this)">Sci-Fi</button>
+    <button onclick="filterMovies('Drama', this)">Drama</button>
+    <button onclick="filterMovies('Animation', this)">Animation</button>
+</div>
+
+
+</body>
+</html>
