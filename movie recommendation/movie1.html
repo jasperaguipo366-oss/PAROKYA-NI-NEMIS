@@ -1,26 +1,71 @@
-<html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <title>MovieVerse</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="hero">
-    <h1>Movies That Match Your Mood.</h1>
 
-    <p>
-        Discover amazing films, explore new stories,
-        and find your next favorite movie.
-        Your movie journey starts here.
-    </p>
+    <h1>MovieVerse</h1>
 
-    <button onclick="scrollToMovies()">
-        Explore Movies 
-    </button>
-</section>
+    <section class="menu">
+        <button onclick="goToHome()">Home</button>
+        <button onclick="goToMovies()">Movies</button>
+        <button onclick="goToReviews()">Reviews</button>
+    </section>
 
-     <script src="script.js"></script>
-     
+    <section class="welcome" id="home">
+        <h2>Welcome to MovieVerse!</h2>
+        <p>Find movies and share your reviews.</p>
+        <button onclick="goToMovies()">Explore Movies</button>
+    </section>
+
+    <section class="section" id="movies">
+        <h2>Movie List</h2>
+
+        <input type="text" id="search" placeholder="Search movie..."
+        onkeyup="showMovies()">
+
+        <select id="genre" onchange="showMovies()">
+            <option value="All">All Genres</option>
+            <option value="Action">Action</option>
+            <option value="Romance">Romance</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Horror">Horror</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+        </select>
+
+        <section id="movieList"></section>
+    </section>
+
+    <section class="section" id="reviews">
+        <h2>Movie Review</h2>
+
+        <form onsubmit="addReview(); return false;">
+            <input type="text" id="movieTitle"
+            placeholder="Movie Title" required>
+
+            <select id="rating">
+                <option value="5">5 Stars</option>
+                <option value="4">4 Stars</option>
+                <option value="3">3 Stars</option>
+                <option value="2">2 Stars</option>
+                <option value="1">1 Star</option>
+            </select>
+
+            <textarea id="reviewText"
+            placeholder="Write your review..." required></textarea>
+
+            <button type="submit">Submit Review</button>
+        </form>
+
+        <section id="reviewList"></section>
+    </section>
+
+    <section class="footer">
+        <p>MovieVerse © 2026</p>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
