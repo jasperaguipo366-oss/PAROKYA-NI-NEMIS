@@ -5,23 +5,14 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <h1>MovieVerse</h1>
-
-    <section class="menu">
-        <button onclick="goToHome()">Home</button>
-        <button onclick="goToMovies()">Movies</button>
-        <button onclick="goToReviews()">Reviews</button>
-    </section>
-
     <section class="welcome" id="home">
-        <h2>Welcome to MovieVerse!</h2>
+        <h2>Welcome to MovieVerse</h2>
         <p>Find movies and share your reviews.</p>
-        <button onclick="goToMovies()">Explore Movies</button>
     </section>
 
     <section class="section" id="movies">
-        <h2>Movie List</h2>
+        
 
         <input type="text" id="search" placeholder="Search movie..."
         onkeyup="showMovies()">
@@ -43,7 +34,7 @@
 
         <form onsubmit="addReview(); return false;">
             <input type="text" id="movieTitle"
-            placeholder="Movie Title" required>
+            placeholder="Movie Title">
 
             <select id="rating">
                 <option value="5">5 Stars</option>
@@ -54,18 +45,14 @@
             </select>
 
             <textarea id="reviewText"
-            placeholder="Write your review..." required></textarea>
+            placeholder="Write your review" ></textarea>
 
             <button type="submit">Submit Review</button>
         </form>
 
         <section id="reviewList"></section>
     </section>
-
-    <section class="footer">
-        <p>MovieVerse © 2026</p>
-    </section>
-
     <script src="script.js"></script>
 </body>
 </html>
+
