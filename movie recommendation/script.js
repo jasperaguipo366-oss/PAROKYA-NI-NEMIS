@@ -54,19 +54,6 @@ function showMovies() {
 
     document.getElementById("movieList").innerHTML = output;
 }
-
-function goToHome() {
-    document.getElementById("home").scrollIntoView();
-}
-
-function goToMovies() {
-    document.getElementById("movies").scrollIntoView();
-}
-
-function goToReviews() {
-    document.getElementById("reviews").scrollIntoView();
-}
-
 function addReview() {
     let title = document.getElementById("movieTitle").value;
     let rating = document.getElementById("rating").value;
@@ -81,9 +68,9 @@ function addReview() {
     `;
 
     document.getElementById("reviewList").innerHTML += output;
-
     document.getElementById("movieTitle").value = "";
     document.getElementById("reviewText").value = "";
 }
 
 showMovies();
+
