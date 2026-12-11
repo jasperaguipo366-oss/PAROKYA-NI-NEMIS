@@ -11,12 +11,6 @@ h1 {
     padding: 20px;
     margin: 0;
 }
-
-.menu {
-    background-color: #333333;
-    padding: 15px;
-}
-
 button {
     background-color: #e63946;
     color: white;
@@ -36,10 +30,10 @@ button:hover {
 }
 
 .section {
-    background-color: rgb(43, 38, 38);
+    background-color: rgb(207, 79, 79);
     margin: 20px;
     padding: 20px;
-    border-radius: 5px;
+    
 }
 
 input, select, textarea {
@@ -52,16 +46,6 @@ input, select, textarea {
 textarea {
     height: 80px;
 }
-
-.movie {
-    background-color: #522f2f;
-    margin: 15px;
-    padding: 15px;
-    display: inline-block;
-    width: 200px;
-    vertical-align: top;
-}
-
 .movie img {
     width: 150px;
     height: 200px;
@@ -71,11 +55,5 @@ textarea {
 .reviewBox {
     background-color: #a02828;
     margin: 10px;
-    padding: 15px;
-}
-
-.footer {
-    background-color: #222222;
-    color: white;
     padding: 15px;
 }
