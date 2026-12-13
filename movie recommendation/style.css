@@ -44,7 +44,7 @@ input, select, textarea {
 }
 
 textarea {
-    height: 80px;
+    height: 40px;
 }
 .movie img {
     width: 200px;
