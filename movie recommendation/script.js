@@ -16,7 +16,14 @@ let genres = [
     "Action"
 ];
 
-let ratings = [9, 8, 7, 8, 9, 9];
+let ratings = [
+     9,
+     8,
+     7, 
+     8, 
+     9, 
+     9
+];
 
 let pictures = [
     "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
@@ -91,3 +98,4 @@ function addReview() {
 }
 
 showMovies();
+
