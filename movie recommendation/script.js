@@ -54,7 +54,7 @@ function showMovies() {
 
             output += '<p>Genre: ' + genres[i] + '</p>';
 
-            output += '<p>Rating: ' + ratings[i] + '/10</p>';
+            output += '<p>Rating: ' + ratings[i] + '</p>';
 
             output += '</section>';
         }
@@ -83,7 +83,7 @@ function addReview() {
 
         output += '<h3>' + title + '</h3>';
 
-        output += '<p>Rating: ' + rating + '/5</p>';
+        output += '<p>Rating: ' + rating + '</p>';
 
         output += '<p>' + review + '</p>';
 
